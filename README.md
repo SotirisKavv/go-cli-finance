@@ -1,6 +1,10 @@
-# 💱 CLI Finance Currency Converter (Go)
+# CLI Finance — Currency converter with smart caching
 
 A real-time currency converter with intelligent caching and external API integration. Demonstrates HTTP client usage, JSON handling, file caching, and environment configuration in Go.
+
+Quick links:
+- Entrypoint: `converter.go`
+- Cache file: `rates.json`
 
 ---
 
@@ -43,9 +47,9 @@ This project demonstrates:
 
 ## 🛠️ Usage
 
-```sh
+```powershell
 # Set API key in .env file
-echo "EXCHANGEAPI_KEY=your_key_here" > .env
+"EXCHANGEAPI_KEY=your_key_here" | Out-File -Encoding utf8 .env
 
 # Convert currencies
 go run converter.go EUR USD 100    # 116.98 USD
@@ -54,5 +58,10 @@ go run converter.go GBP CAD 50     # 85.32 CAD
 ```
 
 ---
+
+## Next steps (ideas)
+
+- Add historical rates support by date
+
 
 **Author:** IAmSotiris
